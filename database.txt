@@ -1,0 +1,71 @@
+CREATE DATABASE mymenu
+
+CREATE TABLE users (
+	ID INT auto increment, 
+	username varchar(70),
+	userpass varchar(50),
+	usermail varchar(50)
+);
+
+Insert into users values (1, 'Jeremy Grigs', 'DCobra199', 'GGcobra@gmail.com');
+Insert into users values (2, 'Ryan Myers', 'Outpost40', 'RKman@gmail.com');
+Insert into users values (3, 'Gary Beck', 'Rotic1Mil', 'Nedroc@gmail.com');
+Insert into users values (4, 'Alan Lyle', 'Starb0w', 'Dyke09@gmail.com');
+Insert into users values (5, 'Jake Mertins', 'Dogd@ys', 'Adven10@gmail.com');
+=========================================================================================
+CREATE TABLE metals ( 
+	Metals varchar(70),
+	Price INT
+	
+);
+
+Insert into metals values ('Gold', '3000');
+Insert into metals values ('Silver', '2000');
+Insert into metals values ('Platinum', '3500');
+Insert into metals values ('Stainless', '500');
+===========================================================================================
+CREATE TABLE jewels (
+	Jewels varchar(70),
+	Price INT
+
+);
+
+Insert into jewels values ('Diamonds', '5000');
+Insert into jewels values ('Rubies', '3000');
+Insert into jewels values ('Sapphires', '2000');
+Insert into jewels values ('Garnets', '3000');
+Insert into jewels values ('Amethysts', '4000');
+Insert into jewels values ('Emeralds', '4000');
+Insert into jewels values ('Topaz', '2000');
+===========================================================================================
+CREATE TABLE designs ( 
+	Designs varchar(70),
+	Price INT
+	
+);
+
+Insert into designs values ('Plain', '0');
+Insert into designs values ('Flowery', '1000');
+Insert into designs values ('Aquatic', '1000');
+Insert into designs values ('Feathered', '1500');
+============================================================================================
+CREATE TABLE shopadmin (
+	adminname varchar(70),
+	adminpass varchar(50)
+
+);
+
+Insert into shopadmin values ('Jack Legaspi', 'HH188');
+============================================================================================
+CREATE TABLE accessories ( 
+	Accessories varchar(70),
+	Price INT
+);
+
+Insert into accessories values ('Earrings', '2000');
+Insert into accessories values ('Necklace', '3000');
+Insert into accessories values ('Bracelet', '3000');
+Insert into accessories values ('Ring', '1000');
+Insert into accessories values ('Anklet', '1000');
+Insert into accessories values ('Armlet', '3000');
+Insert into accessories values ('Leglet', '2000');

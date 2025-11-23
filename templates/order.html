@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url("{{ url_for('static', filename='IMG/initial page wallpaper.png') }}");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-color: black;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        nav {
+            width: 100%;
+            background-color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .navtitle {
+            font-size: 22px;
+            font-weight: bold;
+            color: gold;
+        }
+
+        .navbutton a {
+            margin-left: 15px;
+            text-decoration: none;
+            color: silver;
+            font-weight: bold;
+            padding: 8px 14px;
+            border: 1px solid silver;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .navbutton a:hover {
+            background-color: gold;
+            color: white;
+        }
+
+        /* FLEX CONTAINER FOR BOXES */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 40px;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            width: 350px;
+            padding: 35px 25px;
+            background: white;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        /* CENTERED BOX1 */
+        .box1-wrapper {
+            display: flex;
+            justify-content: center;
+            padding: 20px 0 50px 0;
+        }
+
+        .box1 {
+            width: 1200px;
+            padding: 35px 25px;
+            background: white;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            font-size: 35px;
+            font-family: 'Times New Roman', Times, serif;
+            color: gold;
+            margin-top: 0;
+        }
+
+        /* GOLD & BLACK FORM THEMING */
+        form {
+            margin-top: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            color: black;
+            font-size: 18px;
+        }
+
+        input[type="text"] {
+            width: 60%;
+            padding: 12px;
+            margin-top: 10px;
+            border: 2px solid gold;
+            border-radius: 6px;
+            background-color: white;
+            color: gold;
+            font-size: 16px;
+            text-align: center;
+        }
+
+        input[type="text"]::placeholder {
+            color: gold;
+            opacity: 0.7;
+        }
+
+        button {
+            background-color: black;
+            color: gold;
+            border: 2px solid gold;
+            padding: 10px 25px;
+            margin: 12px;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            background-color: gold;
+            color: black;
+            transform: scale(1.05);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="navtitle">⚜️LUXURIOUS EARTH⚜️</div>
+        <div class="navbutton">
+            <a href="{{ url_for('login') }}">Login</a>
+            <a href="{{ url_for('register') }}">Register</a>
+            <a href="{{ url_for('explore') }}">Explore</a>
+            <a href="{{ url_for('order') }}">Order</a>
+            <a href="{{ url_for('admin') }}">Admin</a>
+            <a href="{{ url_for('about') }}">About</a>
+            <a href="{{ url_for('profile') }}">Profile</a>
+            <a href="{{ url_for('home') }}">Home</a>
+        </div>
+    </nav>
+
+    <!-- FLEXBOX WRAPPER FOR ALL BOXES -->
+    <div class="container">
+
+        <div class="box">
+            <h2>Accessories</h2>
+            <p>Necklace — PHP3000</p>
+            <p>Bracelet — PHP3000</p>
+            <p>Anklet — PHP1000</p>
+            <p>Earrings — PHP2000</p>
+            <p>Ring — PHP1000</p>
+            <p>Armlet — PHP3000</p>
+        </div>
+
+        <div class="box">
+            <h2>Designs</h2>
+            <p>None — PHP0</p>
+            <p>Aquatic — PHP1000</p>
+            <p>Flowery — PHP1000</p>
+            <p>Feathered — PHP1500</p>
+        </div>
+
+        <div class="box">
+            <h2>Jewels</h2>
+            <p>None — PHP0</p>
+            <p>Diamonds — PHP3000</p>
+            <p>Rubies — PHP3000</p>
+            <p>Sapphires — PHP1000</p>
+            <p>Garnets — PHP2000</p>
+            <p>Amethysts — PHP1000</p>
+            <p>Emeralds — PHP3000</p>
+            <p>Topaz — PHP2000</p>
+        </div>
+
+        <div class="box">
+            <h2>Metals</h2>
+            <p>Platinum — PHP3500</p>
+            <p>Gold — PHP3000</p>
+            <p>Silver — PHP2000</p>
+            <p>Stainless — PHP500</p>
+        </div>
+
+    </div>
+
+    <!-- CENTERED BOX1 -->
+    <div class="box1-wrapper">
+        <div class="box1">
+
+            <h2>Order</h2>
+            <h4>How to order example: Ring + Silver + Flowery</h4>
+            <h4>Note: For add-ons with the "None" option, you can leave it blank.</h4>
+
+            <form>
+                <label for="Order">Order</label><br>
+                <input type="text" id="Order" placeholder="Necklace + Gold + Diamonds + Feathered" required>
+
+                <br><br>
+
+                <form action="{{ url_for('cashpayment') }}" method="POST">
+                    <button type="submit">CASH-PAYMENT</button>
+                </form>
+
+                <form action="{{ url_for('onlinepayment') }}" method="POST">
+                    <button type="submit">ONLINE-PAYMENT</button>
+                </form>
+                
+            </form>
+
+        </div>
+    </div>
+
+</body>
+</html>

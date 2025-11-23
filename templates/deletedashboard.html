@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="navtitle">⚜️LUXURIOUS EARTH⚜️</div>
+        <div class="navbutton">
+            <a href="{{ url_for('addaccessories') }}">DELETE-accessories</a>
+            <a href="{{ url_for('addusers') }}">DELETE-users</a>
+            <a href="{{ url_for('addmetals') }}">DELETE-metals</a>
+            <a href="{{ url_for('addjewels') }}">DELETE-jewels</a>
+            <a href="{{ url_for('adddesigns') }}">DELETE-designs</a>
+            <a href="{{ url_for('main') }}">LOGOUT</a>
+        </div>
+    </nav>
+
+    <div class="box">
+     <h2>💎WELCOME💎ADMIN</h2>
+     <h3></h3>
+     <a href="{{ url_for('dashboard') }}">ADD</a>
+     <a href="{{ url_for('editdashboard') }}">EDIT</a>
+     <a href="{{ url_for('displaydashboard') }}">VIEW</a>
+    </div>
+
+</body>
+</html>
